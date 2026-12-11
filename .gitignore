@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+/data/
+/archive/
+/runs/
+**/target/
+*.exe
+*.dll
+*.pdb
+*.wav
+*.zip
